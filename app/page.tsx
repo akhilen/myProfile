@@ -30,7 +30,7 @@ export default function Home() {
         </div>
         <aside className="hero-card" aria-label="Career snapshot">
           <div className="status"><i /> Available for opportunities</div><div className="monogram">A<span>khil</span></div>
-          <div className="hero-card-bottom"><div><strong>7+</strong><span>years in<br />front-end</span></div><div><strong>10+</strong><span>interfaces<br />delivered</span></div><div><strong>100%</strong><span>test<br />coverage</span></div></div>
+          <div className="hero-card-bottom"><div><strong>7+</strong><span>years in<br />front-end</span></div><div><strong>10+</strong><span>modules<br />delivered</span></div><div><strong>100%</strong><span>test<br />coverage</span></div></div>
         </aside>
       </section>
       <section className="intro-strip" aria-label="Professional focus"><p>React engineering</p><span>✦</span><p>Full-stack development</p><span>✦</span><p>Product-minded delivery</p><span>✦</span></section>
